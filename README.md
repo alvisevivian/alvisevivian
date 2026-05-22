@@ -18,8 +18,7 @@
 ## 🔭 About Me
 - 🧑‍💻 Developing iOS apps professionally with **SwiftUI**, focusing on UI/UX with animations, rounded components, and interactive design.  
 - 🤖 Exploring **AI & Machine Learning**, Kaggle competitions, and educational AI apps for beginners.  
-- 🎮 Designing 3D environments for **Meta Quest** VR experiences.  
-- 🏗 Passionate about **3D printing** and building physical models for educational projects.  
+- 🎮 Designing 3D environments for **Meta Quest** VR experiences.    
 - 🏆 Winner of the **Swift Student Challenge 2025**.  
 - 📚 IB DP student at  **H-Farm International School**.  
 
