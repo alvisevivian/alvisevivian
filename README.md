@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Alvise Vivian 👋
+# Hi, I'm Alvise Vivian  👋
 
 ### Building apps, exploring AI and making complex ideas interactive.
 
