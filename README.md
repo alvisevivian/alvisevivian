@@ -18,7 +18,15 @@ I build applications and interactive experiences that make technology easier to 
 
 I enjoy bringing an idea all the way from a first prototype to a usable product, with particular attention to clear interfaces, animation and the way people learn through interaction.
 
-I won Apple's **Swift Student Challenge 2025** with **EncryptLens**. More recently, I worked with my team on **AmTree** for the **NASA Space Apps Challenge 2026 hackathon in Milan**.
+I’m an IB Diploma Programme student at H-FARM International School and a SwiftUI developer. I’ve built iOS apps for education and tourism and worked with my team on **AmTree** at the **NASA Space Apps Challenge 2026** in Milan.
+
+## Selected achievements
+
+- **Apple Swift Student Challenge winner (2025)** for EncryptLens, with an invitation to Apple Park for WWDC25.
+- **28th nationally at the Italian Artificial Intelligence Olympiad (2026).**
+- **Full merit scholarship** to attend H-FARM International School.
+- **Tonino Nussato Award (2025)** and **Premio Eccellenze (2024)** for student achievement.
+- **Recognized by Venice’s Councillor for Tourism (2023)** for MyVenice.
 
 ## Featured projects
 
