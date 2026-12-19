@@ -49,11 +49,6 @@ I won Apple's **Swift Student Challenge 2025** with **EncryptLens**. More recent
     <td>Interactive learning experiences that make quantum computing ideas easier to explore.</td>
     <td><a href="https://alvisevivian.com/#projects">Portfolio</a></td>
   </tr>
-  <tr>
-    <td><strong>The Farm Force</strong><br />Ongoing exploration</td>
-    <td>A technology project built around experimentation and creative development.</td>
-    <td><a href="https://github.com/alvisevivian/TheFarmForce">Repository</a><br /><a href="https://alvisevivian.com/#projects">Portfolio</a></td>
-  </tr>
 </table>
 
 ## Research and experiments
@@ -63,8 +58,6 @@ I won Apple's **Swift Student Challenge 2025** with **EncryptLens**. More recent
   <tr><td><strong>Kaggle Crypto Forecasting</strong></td><td>Exploring short term cryptocurrency price prediction with Python, machine learning and historical data.</td></tr>
   <tr><td><strong>MAP Project</strong></td><td>Using natural language processing to investigate student misconceptions in mathematics.</td></tr>
 </table>
-
-Other public work includes [Francesco Talon PP](https://github.com/alvisevivian/Francesco_Talon_PP) and [Valma Restaurant Management](https://github.com/alvisevivian/valma_restaurant_managemant). My [repositories](https://github.com/alvisevivian?tab=repositories) also contain smaller experiments and ongoing work.
 
 ## My toolbox
 
